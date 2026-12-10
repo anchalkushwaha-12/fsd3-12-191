@@ -13,7 +13,7 @@ const server = http.createServer((req, res) => {
   else if (req.url === "/product") {
 
 
-    const stream = createReadStream("product.html", { encoding: "utf-8" });
+    const stream = createReadStream("product.html",   { encoding: "utf-8" });
     stream.pipe(res);
 
     
