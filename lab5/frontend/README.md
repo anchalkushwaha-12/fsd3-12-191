@@ -17,3 +17,13 @@ eg . App,book,user,project,productlist
 4. component can be callled as html tags
 eg . <APP/>,<Book/>,<User/> <project/> <projectlist/>
 5. must be closed during rendering
+# useState
+it is function of react package that will  manages page state.
+state means update on page() of any things like button click , validation error, variable value change extra
+it return 2 things 1. a variable ,2. a function
+` const [isLogin, setLogin] = useState(true);`
+` const [isLogin, setLogin] = useState(true);`
+` const [isLogin, setLogin] = useState(true);`
+` const [isLogin, setLogin] = useState(true);`
+` const [isLogin, setLogin] = useState(true);`
+. rafce
