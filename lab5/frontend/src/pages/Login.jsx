@@ -1,7 +1,10 @@
-const Login = ({setLogin}) => {
-const handleLogin=()=>{
-    setLogin(true);
-
+import { useState } from "react";
+const Login = () => {
+  const [username, setUsername] = useState("");
+  const [password, setPassword] = useState("");
+  const handleLogin = (e) => {
+    e.preventDefault();
+    // Handle login logic here
 };
 
   return (

@@ -1,16 +1,7 @@
-import "./App.css"
-import { useState } from "react";
-import Home from "./pages/Home";
-import Login from "./pages/Login";
+import Login19 from "./components/Login19";
 
 function App() {
-  const [isLogin, setLogin] = useState(true);
-
-  return (
-    isLogin
-      ? <Home setLogin={setLogin} />
-      : <Login setLogin={setLogin} />
-  );
+  return <Login19 />;
 }
 
 export default App;

@@ -27,3 +27,5 @@ it return 2 things 1. a variable ,2. a function
 ` const [isLogin, setLogin] = useState(true);`
 ` const [isLogin, setLogin] = useState(true);`
 . rafce
+# useEffect
+it is a function in react package that fill automatically execute some code after page load it also cantaion a depandecy arrary that will till how many time useeffect will execute if it is blank then execute at the one
